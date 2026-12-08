@@ -14,6 +14,7 @@ updates_unsupported = {
 
     # Missing on the Update Catalog.
     'KB5071959',
+    'KB5134650',
 }
 
 update_archs_unsupported = {
