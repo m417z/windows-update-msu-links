@@ -5380,6 +5380,10 @@
       "x64": "https://catalog.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/c059f12f-de02-4f78-a57f-f10830350250/public/windows11.0-kb5134130-x64_e482120afd7b374cea3a459bd38c0afa268db5c0.msu",
       "arm64": "https://catalog.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/8d88bd87-84d1-4a4a-a480-7744c3f25653/public/windows11.0-kb5134130-arm64_39b799d8123dd245566bb5196bd41dee124da1b6.msu"
     },
+    "KB5134650": {
+      "x64": null,
+      "arm64": null
+    },
     "KB5136483": {
       "x64": "https://catalog.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/2c9f6072-741f-458b-9656-ce6cbc1ea071/public/windows11.0-kb5136483-x64_ba42710f193f68ab43a4647e96edff6c1bab9e98.msu",
       "arm64": "https://catalog.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/6a0fc890-ecf8-47bf-ae0d-237b882bd5ba/public/windows11.0-kb5136483-arm64_76bb3daa257adaf21b557b806f6869b16867a6d5.msu"
