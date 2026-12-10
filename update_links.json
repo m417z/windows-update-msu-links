@@ -1547,6 +1547,10 @@
     "KB5134786": {
       "x86": "https://catalog.s.download.windowsupdate.com/d/msdownload/update/software/secu/2026/12/windows10.0-kb5134786-x86_166b9b8df601ce038cf5cc661436a0f2e673ebd1.msu",
       "x64": "https://catalog.s.download.windowsupdate.com/d/msdownload/update/software/secu/2026/12/windows10.0-kb5134786-x64_1498fc079b1f3c70dc69653c435792a33b606c28.msu"
+    },
+    "KB5143581": {
+      "x86": "https://catalog.s.download.windowsupdate.com/d/msdownload/update/software/secu/2026/12/windows10.0-kb5143581-x86_f0e314d6c3678a8aa8da85363f1dfb8f952b4c8a.msu",
+      "x64": "https://catalog.s.download.windowsupdate.com/d/msdownload/update/software/secu/2026/12/windows10.0-kb5143581-x64_a44a2f58c9a7b0d1d7a623987553c969d24fec47.msu"
     }
   },
   "1703": {
@@ -3573,6 +3577,10 @@
     "KB5136490": {
       "x86": "https://catalog.s.download.windowsupdate.com/c/msdownload/update/software/updt/2026/11/windows10.0-kb5136490-x86_5d3b533e0e8ba9de9fed56d5968bbc47fe5850d5.msu",
       "x64": "https://catalog.s.download.windowsupdate.com/c/msdownload/update/software/updt/2026/11/windows10.0-kb5136490-x64_54372dedcb0fe875848b3b3477f5ce5c213189b0.msu"
+    },
+    "KB5143582": {
+      "x86": "https://catalog.s.download.windowsupdate.com/d/msdownload/update/software/secu/2026/12/windows10.0-kb5143582-x86_de0df55ecafae76bfcbc123a4394b11e2814dc32.msu",
+      "x64": "https://catalog.s.download.windowsupdate.com/c/msdownload/update/software/secu/2026/12/windows10.0-kb5143582-x64_a3fdd1b89a3ac5080ad6cf1168696b93db34c5fc.msu"
     }
   },
   "1903": {
@@ -4593,6 +4601,11 @@
       "x86": "https://catalog.s.download.windowsupdate.com/c/msdownload/update/software/updt/2026/11/windows10.0-kb5136493-x86_20445b8ad70c7d6886a1e37438ea85d17328287c.msu",
       "x64": "https://catalog.s.download.windowsupdate.com/c/msdownload/update/software/updt/2026/11/windows10.0-kb5136493-x64_11be8880831b3f254f40a9a9176f1b1886e339bc.msu",
       "arm64": "https://catalog.s.download.windowsupdate.com/c/msdownload/update/software/updt/2026/11/windows10.0-kb5136493-arm64_7e4d982d5082fe7c2e9b2333e5cee807641fdced.msu"
+    },
+    "KB5143583": {
+      "x86": "https://catalog.s.download.windowsupdate.com/d/msdownload/update/software/secu/2026/12/windows10.0-kb5143583-x86_76594d0f35acfd919e5be523d526f64e854a0c99.msu",
+      "x64": "https://catalog.s.download.windowsupdate.com/c/msdownload/update/software/secu/2026/12/windows10.0-kb5143583-x64_aa262933f1ea5287f2819bf875dfdf54c2647301.msu",
+      "arm64": "https://catalog.s.download.windowsupdate.com/d/msdownload/update/software/secu/2026/12/windows10.0-kb5143583-arm64_a502b74371ad4d1df56b333303533ce798e991d5.msu"
     }
   },
   "22H2": {
@@ -5677,6 +5690,10 @@
     "KB5135566": {
       "x64": "https://catalog.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/bc04a60a-d5af-48ed-92e6-6b6192fa7869/public/windows11.0-kb5135566-x64_3252a3d27b5f97cc344b68f79473bc2e82cac65d.msu",
       "arm64": "https://catalog.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/356af7cc-612a-446c-ac8a-2f5c736eda13/public/windows11.0-kb5135566-arm64_88b4f680c6641ff1278221e19d1e942d3f2a0554.msu"
+    },
+    "KB5143579": {
+      "x64": "https://catalog.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/33d79952-6bc7-40f8-b182-f3559b9f3718/public/windows11.0-kb5143579-x64_16114f4c9d6d0654c57d06cad1034f866d0f7c0a.msu",
+      "arm64": "https://catalog.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/c617b4fc-5df9-4409-affa-c39a5d5e7dd7/public/windows11.0-kb5143579-arm64_0ddd82dba09d3e963d76315afbc8394c548b6023.msu"
     }
   },
   "11-25H2": {
@@ -5781,6 +5798,10 @@
     "KB5135564": {
       "x64": "https://catalog.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/4f16bceb-35a6-4816-9f77-4d99a3d5825e/public/windows11.0-kb5135564-x64_6f10e71cd7402b4c8550b359c95557a3bd2cc213.msu",
       "arm64": "https://catalog.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/6c0b71d0-ed75-4948-ba99-30445e517304/public/windows11.0-kb5135564-arm64_da5d3d9d83eaebfb91e0e4ba8125d101de45f375.msu"
+    },
+    "KB5143578": {
+      "x64": "https://catalog.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/e1d1812f-0cbc-4397-828d-97bd5c00ea93/public/windows11.0-kb5143578-x64_c368d50fa3c48896fb2f81c44af8537b8d271f5c.msu",
+      "arm64": "https://catalog.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/92539361-53db-4454-b287-420a2ce9bce5/public/windows11.0-kb5143578-arm64_f02d3295f6f58b7a83a8edade52973bf3f58b9d3.msu"
     }
   }
 }
