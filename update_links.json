@@ -5694,6 +5694,10 @@
     "KB5143579": {
       "x64": "https://catalog.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/33d79952-6bc7-40f8-b182-f3559b9f3718/public/windows11.0-kb5143579-x64_16114f4c9d6d0654c57d06cad1034f866d0f7c0a.msu",
       "arm64": "https://catalog.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/c617b4fc-5df9-4409-affa-c39a5d5e7dd7/public/windows11.0-kb5143579-arm64_0ddd82dba09d3e963d76315afbc8394c548b6023.msu"
+    },
+    "KB5143899": {
+      "x64": "https://catalog.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/01a78cb4-e56f-4092-9632-dad8486b88ee/public/windows11.0-kb5143899-x64_d866c29a70d6675bcaee067dc5e21d20e05c889e.msu",
+      "arm64": "https://catalog.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/8f629dec-28bd-4eee-8618-39414fefcf15/public/windows11.0-kb5143899-arm64_807419e9fe5246f329fcedc829b0ed6e271c495a.msu"
     }
   },
   "11-25H2": {
@@ -5802,6 +5806,10 @@
     "KB5143578": {
       "x64": "https://catalog.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/e1d1812f-0cbc-4397-828d-97bd5c00ea93/public/windows11.0-kb5143578-x64_c368d50fa3c48896fb2f81c44af8537b8d271f5c.msu",
       "arm64": "https://catalog.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/92539361-53db-4454-b287-420a2ce9bce5/public/windows11.0-kb5143578-arm64_f02d3295f6f58b7a83a8edade52973bf3f58b9d3.msu"
+    },
+    "KB5143901": {
+      "x64": "https://catalog.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/105d376d-a93a-446f-b0bd-16957959d72d/public/windows11.0-kb5143901-x64_946187b81f51a4fc779565840e388f6801b8184c.msu",
+      "arm64": "https://catalog.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/3f7c30fa-a4f4-4f7f-9dbd-471cf815dc5e/public/windows11.0-kb5143901-arm64_03fbf26e7ef0acfbe707a76aaa500b988eb48ed5.msu"
     }
   }
 }
